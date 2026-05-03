@@ -1,0 +1,1897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Immortal — 15 Women Who Changed Everything</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-deep: #06060c;
+            --bg-card: #0e0e18;
+            --gold: #c9a84c;
+            --gold-light: #e8d5a0;
+            --gold-dim: #8a7434;
+            --cream: #f5e6c8;
+            --text-primary: #e8e0d4;
+            --text-secondary: #9a9388;
+            --text-muted: #5a564f;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-deep);
+            color: var(--text-primary);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* ── Starfield Background ── */
+        .starfield {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .star {
+            position: absolute;
+            border-radius: 50%;
+            background: white;
+            animation: twinkle var(--dur) ease-in-out infinite alternate;
+        }
+        @keyframes twinkle {
+            0% { opacity: var(--min-o); transform: scale(1); }
+            100% { opacity: var(--max-o); transform: scale(1.3); }
+        }
+
+        /* ── Global Container ── */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ── Hero Section ── */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            padding: 4rem 2rem;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; right: 0;
+            height: 200px;
+            background: linear-gradient(to bottom, transparent, var(--bg-deep));
+        }
+
+        .hero-overline {
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 0.8rem;
+            letter-spacing: 0.4em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: fadeUp 1s 0.3s forwards;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: clamp(4rem, 12vw, 10rem);
+            line-height: 0.9;
+            letter-spacing: -0.03em;
+            background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 40%, var(--gold-dim) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeUp 1.2s 0.6s forwards;
+        }
+
+        .hero-subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            font-weight: 300;
+            font-style: italic;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin-bottom: 3rem;
+            opacity: 0;
+            animation: fadeUp 1s 0.9s forwards;
+        }
+
+        .hero-dedication {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 400;
+            color: var(--text-muted);
+            max-width: 600px;
+            line-height: 1.8;
+            opacity: 0;
+            animation: fadeUp 1s 1.2s forwards;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 3rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            opacity: 0;
+            animation: fadeUp 1s 1.8s forwards;
+        }
+        .scroll-indicator .chevron {
+            width: 24px;
+            height: 24px;
+            border-right: 2px solid var(--gold-dim);
+            border-bottom: 2px solid var(--gold-dim);
+            transform: rotate(45deg);
+            animation: scrollBounce 2s infinite;
+        }
+        @keyframes scrollBounce {
+            0%, 100% { transform: rotate(45deg) translateY(0); opacity: 0.3; }
+            50% { transform: rotate(45deg) translateY(8px); opacity: 0.8; }
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ── Section Divider ── */
+        .section-divider {
+            text-align: center;
+            padding: 5rem 0 3rem;
+            position: relative;
+            z-index: 1;
+        }
+        .section-divider .line {
+            display: inline-block;
+            width: 60px;
+            height: 1px;
+            background: var(--gold-dim);
+            vertical-align: middle;
+            margin: 0 1.5rem;
+        }
+        .section-divider .diamond {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: var(--gold);
+            transform: rotate(45deg);
+            vertical-align: middle;
+        }
+
+        /* ── Tribute Cards ── */
+        .tributes {
+            position: relative;
+            z-index: 1;
+            padding-bottom: 4rem;
+        }
+
+        .tribute-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            margin-bottom: 6rem;
+            background: var(--bg-card);
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(201, 168, 76, 0.08);
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+            position: relative;
+        }
+        .tribute-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .tribute-card:hover {
+            border-color: rgba(201, 168, 76, 0.2);
+        }
+        .tribute-card:nth-child(even) {
+            direction: rtl;
+        }
+        .tribute-card:nth-child(even) > * {
+            direction: ltr;
+        }
+
+        .card-visual {
+            position: relative;
+            min-height: 480px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card-visual .gradient-bg {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            z-index: 0;
+        }
+        .card-visual .portrait-img {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            z-index: 1;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            filter: grayscale(40%) contrast(1.05);
+        }
+        .card-visual .portrait-img.loaded {
+            opacity: 1;
+        }
+        .card-visual::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            z-index: 2;
+        }
+        .tribute-card:nth-child(odd) .card-visual::after {
+            background: linear-gradient(to right, transparent 30%, var(--bg-card) 100%);
+        }
+        .tribute-card:nth-child(even) .card-visual::after {
+            background: linear-gradient(to left, transparent 30%, var(--bg-card) 100%);
+        }
+        .card-visual .initials {
+            position: relative;
+            z-index: 3;
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: 8rem;
+            color: rgba(255,255,255,0.06);
+            letter-spacing: -0.05em;
+            user-select: none;
+            transition: color 0.5s;
+        }
+        .card-visual .portrait-img.loaded ~ .initials,
+        .card-visual:has(.portrait-img.loaded) .initials {
+            color: rgba(255,255,255,0.03);
+        }
+
+        .card-content {
+            padding: 3rem 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .card-field {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+        .card-field .dot {
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: var(--gold);
+        }
+
+        .card-name {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 3vw, 2.6rem);
+            font-weight: 700;
+            color: var(--cream);
+            margin-bottom: 0.3rem;
+            line-height: 1.15;
+        }
+
+        .card-years {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .card-achievement {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        .card-achievement strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .card-quote {
+            position: relative;
+            padding: 1.2rem 0 0 1.5rem;
+            border-left: 2px solid var(--gold-dim);
+            margin-top: auto;
+        }
+        .card-quote p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            color: var(--gold-light);
+            line-height: 1.6;
+        }
+
+        .card-number {
+            position: absolute;
+            top: 1.5rem;
+            font-family: 'Playfair Display', serif;
+            font-size: 0.9rem;
+            color: var(--gold-dim);
+            opacity: 0.6;
+        }
+        .tribute-card:nth-child(odd) .card-number { right: 1.5rem; }
+        .tribute-card:nth-child(even) .card-number { left: 1.5rem; }
+
+        /* ── Memorial Section ── */
+        .memorial {
+            padding: 6rem 0;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .memorial::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 10%; right: 10%;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--gold-dim), transparent);
+        }
+        .memorial-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            color: var(--cream);
+            margin-bottom: 2rem;
+        }
+        .memorial-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin: 0 auto 4rem;
+            line-height: 1.8;
+        }
+
+        .taken-too-soon {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+        .taken-too-soon .soul {
+            text-align: center;
+            width: 120px;
+        }
+        .taken-too-soon .soul .age-ring {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            border: 2px solid var(--gold-dim);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 0.8rem;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--gold-light);
+            transition: all 0.3s;
+        }
+        .taken-too-soon .soul:hover .age-ring {
+            border-color: var(--gold);
+            box-shadow: 0 0 20px rgba(201, 168, 76, 0.2);
+        }
+        .taken-too-soon .soul .name {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+        .taken-too-soon .soul .label {
+            font-size: 0.65rem;
+            color: var(--text-muted);
+            margin-top: 0.2rem;
+        }
+
+        /* ── Denied Recognition ── */
+        .denied {
+            padding: 3rem 0 6rem;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .denied-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            font-weight: 700;
+            color: var(--cream);
+            margin-bottom: 1.5rem;
+        }
+        .denied-subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            color: var(--text-muted);
+            margin-bottom: 3rem;
+        }
+        .denied-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .denied-item {
+            background: rgba(201, 168, 76, 0.03);
+            border: 1px solid rgba(201, 168, 76, 0.08);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: left;
+        }
+        .denied-item .who {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            color: var(--gold-light);
+            margin-bottom: 0.5rem;
+        }
+        .denied-item .what {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .denied-item .what em {
+            color: var(--gold);
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        /* ── Closing Quote ── */
+        .closing {
+            padding: 6rem 0 8rem;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .closing::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 10%; right: 10%;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--gold-dim), transparent);
+        }
+        .closing-quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(1.5rem, 4vw, 2.4rem);
+            font-weight: 300;
+            font-style: italic;
+            color: var(--gold-light);
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            line-height: 1.6;
+        }
+        .closing-attribution {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            letter-spacing: 0.1em;
+        }
+        .closing-footer {
+            margin-top: 4rem;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            opacity: 0.5;
+        }
+        .closing-footer .heart {
+            color: var(--gold);
+            font-size: 0.9rem;
+        }
+
+        /* ── Responsive ── */
+        @media (max-width: 900px) {
+            .tribute-card {
+                grid-template-columns: 1fr;
+            }
+            .tribute-card:nth-child(even) {
+                direction: ltr;
+            }
+            .card-visual {
+                min-height: 320px;
+            }
+            .card-visual::after {
+                background: linear-gradient(to bottom, transparent 40%, var(--bg-card) 100%) !important;
+            }
+            .card-content {
+                padding: 2rem 1.5rem;
+            }
+            .card-number {
+                right: 1.5rem !important;
+                left: auto !important;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 0 1rem;
+            }
+            .hero {
+                padding: 2rem 1rem;
+            }
+        }
+
+        /* ── Scrollbar ── */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: var(--bg-deep); }
+        ::-webkit-scrollbar-thumb { background: var(--gold-dim); border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+
+        /* ── Card Navigator (fixed pill) ── */
+        .card-nav {
+            position: fixed;
+            right: 2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 100;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.4rem;
+            opacity: 0;
+            transition: opacity 0.5s;
+            pointer-events: none;
+        }
+        .card-nav.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .card-nav button {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(201,168,76,0.25);
+            background: rgba(14,14,24,0.85);
+            backdrop-filter: blur(8px);
+            color: var(--gold);
+            font-size: 1.1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+        .card-nav button:hover {
+            background: rgba(201,168,76,0.15);
+            border-color: var(--gold);
+            transform: scale(1.1);
+        }
+        .card-nav button:disabled {
+            opacity: 0.2;
+            cursor: default;
+            transform: none;
+        }
+        .card-nav .nav-counter {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.85rem;
+            color: var(--gold-light);
+            text-align: center;
+            line-height: 1.2;
+            padding: 0.3rem 0;
+            min-width: 40px;
+        }
+        .card-nav .nav-counter .current {
+            font-size: 1.4rem;
+            font-weight: 700;
+            display: block;
+        }
+        .card-nav .nav-counter .total {
+            font-size: 0.65rem;
+            color: var(--text-muted);
+            letter-spacing: 0.1em;
+        }
+        .card-nav .nav-name {
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 0.75rem;
+            font-style: italic;
+            color: var(--gold-dim);
+            max-height: 140px;
+            overflow: hidden;
+            margin-top: 0.3rem;
+            transition: color 0.3s;
+        }
+        .card-nav .music-toggle {
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+        }
+        .card-nav .music-toggle.muted {
+            opacity: 0.3;
+        }
+
+        /* ── Dot trail (mini progress) ── */
+        .card-nav .dot-trail {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            margin: 0.3rem 0;
+        }
+        .card-nav .dot-trail .pip {
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: var(--text-muted);
+            transition: all 0.4s;
+        }
+        .card-nav .dot-trail .pip.lit {
+            background: var(--gold);
+            box-shadow: 0 0 6px rgba(201,168,76,0.5);
+            transform: scale(1.4);
+        }
+
+        /* ── Autoplay progress ring ── */
+        .autoplay-ring {
+            position: fixed;
+            bottom: 2.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 100;
+            width: 44px;
+            height: 44px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.5s;
+        }
+        .autoplay-ring.active {
+            opacity: 1;
+        }
+        .autoplay-ring svg {
+            width: 100%;
+            height: 100%;
+            transform: rotate(-90deg);
+        }
+        .autoplay-ring .ring-bg {
+            fill: none;
+            stroke: rgba(201,168,76,0.12);
+            stroke-width: 2;
+        }
+        .autoplay-ring .ring-fill {
+            fill: none;
+            stroke: var(--gold);
+            stroke-width: 2.5;
+            stroke-linecap: round;
+            stroke-dasharray: 119.38;
+            stroke-dashoffset: 119.38;
+            transition: stroke-dashoffset 0.1s linear;
+        }
+
+        #autoplayToggle.playing {
+            color: var(--gold-light);
+            background: rgba(201,168,76,0.15);
+            border-color: var(--gold);
+        }
+
+        @media (max-width: 900px) {
+            .card-nav { right: 0.8rem; }
+            .card-nav button { width: 34px; height: 34px; font-size: 0.9rem; }
+            .card-nav .nav-name { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Starfield -->
+    <div class="starfield" id="starfield"></div>
+
+    <!-- ════════════════════════ HERO ════════════════════════ -->
+    <header class="hero">
+        <div class="hero-overline">A Tribute to the Extraordinary</div>
+        <h1 class="hero-title">IMMORTAL</h1>
+        <p class="hero-subtitle">
+            Fifteen women who bent the arc of history — not with permission,
+            but with brilliance the world could not ignore.
+        </p>
+        <p class="hero-dedication">
+            They computed the trajectories of spacecraft. They split the atom.
+            They decoded the structure of life itself. They were told no — by institutions,
+            by colleagues, by centuries of convention — and they answered with work
+            so undeniable the world had to catch up.
+            <br><br>
+            This is for them.
+        </p>
+        <div class="scroll-indicator"><div class="chevron"></div></div>
+    </header>
+
+    <!-- ════════════════════════ TRIBUTES ════════════════════════ -->
+    <main class="container tributes">
+
+        <!-- ── 01 · Lady Ada Lovelace ── -->
+        <article class="tribute-card" data-index="1">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #2d1b4e 0%, #1a1035 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="ada_lovelace_portrait.png" alt="Lady Ada Lovelace" loading="lazy">
+                <span class="initials">AL</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">01</span>
+                <div class="card-field"><span class="dot"></span> Computing &bull; Mathematics</div>
+                <h2 class="card-name">Lady Ada Lovelace</h2>
+                <p class="card-years">1815 – 1852 &nbsp;·&nbsp; Gone at 36</p>
+                <p class="card-achievement">
+                    The <strong>first computer programmer</strong> — a century before computers existed.
+                    Working on Charles Babbage's Analytical Engine, she wrote the first algorithm
+                    intended for machine execution. More remarkably, she foresaw that machines
+                    could compose music, generate graphics, and go far beyond pure calculation.
+                    She saw the future and wrote its first instructions.
+                </p>
+                <div class="card-quote">
+                    <p>"The Analytical Engine weaves algebraical patterns, just as the Jacquard loom weaves flowers and leaves."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 02 · Grace Hopper ── -->
+        <article class="tribute-card" data-index="2">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #1a2744 0%, #0f1a30 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="grace_hopper_portrait.png" alt="Rear Admiral Grace Hopper" loading="lazy">
+                <span class="initials">GH</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">02</span>
+                <div class="card-field"><span class="dot"></span> Computing &bull; US Navy</div>
+                <h2 class="card-name">Grace Hopper</h2>
+                <p class="card-years">1906 – 1992 &nbsp;·&nbsp; Rear Admiral, USN</p>
+                <p class="card-achievement">
+                    Invented the <strong>first compiler</strong> and paved the road to COBOL — the idea that
+                    programming languages should be readable by humans. Found the first literal
+                    computer "bug" (an actual moth in the Harvard Mark II relay, taped into the logbook).
+                    Served in the Navy until age 79. Retired as the oldest active-duty officer.
+                </p>
+                <div class="card-quote">
+                    <p>"It's easier to ask forgiveness than it is to get permission."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 03 · Hedy Lamarr ── -->
+        <article class="tribute-card" data-index="3">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #3a1a1a 0%, #251010 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="hedy_lamarr_portrait.png" alt="Hedy Lamarr" loading="lazy">
+                <span class="initials">HL</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">03</span>
+                <div class="card-field"><span class="dot"></span> Invention &bull; Telecommunications</div>
+                <h2 class="card-name">Hedy Lamarr</h2>
+                <p class="card-years">1914 – 2000 &nbsp;·&nbsp; Actress &amp; Inventor</p>
+                <p class="card-achievement">
+                    Hollywood's most beautiful face hid one of its sharpest minds. Co-invented
+                    <strong>frequency-hopping spread spectrum</strong> during WWII to prevent torpedo
+                    jamming. That exact technology now underpins WiFi, Bluetooth, and GPS.
+                    The world saw glamour; she saw radio frequencies.
+                </p>
+                <div class="card-quote">
+                    <p>"Any girl can be glamorous. All you have to do is stand still and look stupid."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 04 · Katherine Johnson ── -->
+        <article class="tribute-card" data-index="4">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #0a1628 0%, #0d1f3a 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="katherine_johnson_portrait.png" alt="Katherine Johnson — at her desk with orbital trajectory equations on the blackboard behind her" loading="lazy">
+                <span class="initials">KJ</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">04</span>
+                <div class="card-field"><span class="dot"></span> Mathematics &bull; NASA</div>
+                <h2 class="card-name">Katherine Johnson</h2>
+                <p class="card-years">1918 – 2020 &nbsp;·&nbsp; NASA Mathematician</p>
+                <p class="card-achievement">
+                    Her orbital mechanics calculations were so precise that <strong>John Glenn
+                    refused to fly</strong> until she personally verified the computer's numbers.
+                    A Black woman in 1960s Virginia, she calculated trajectories for Mercury,
+                    Apollo, and the Space Shuttle. She didn't just count stars — she mapped the
+                    paths between them.
+                </p>
+                <div class="card-quote">
+                    <p>"I counted everything. I counted the steps to the road, the steps up to church, the number of dishes and silverware I washed."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 05 · Marie Curie ── -->
+        <article class="tribute-card" data-index="5">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #1a2e1a 0%, #0f200f 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="marie_curie_portrait.png" alt="Marie Curie" loading="lazy">
+                <span class="initials">MC</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">05</span>
+                <div class="card-field"><span class="dot"></span> Physics &bull; Chemistry</div>
+                <h2 class="card-name">Marie Curie</h2>
+                <p class="card-years">1867 – 1934 &nbsp;·&nbsp; Two Nobel Prizes</p>
+                <p class="card-achievement">
+                    First woman to win a Nobel Prize. First <strong>person</strong> to win two — Physics
+                    (1903) and Chemistry (1911). Discovered polonium and radium. Coined the
+                    term "radioactivity." Her research notes are still so radioactive they're
+                    kept in lead-lined boxes. She literally glowed with discovery.
+                </p>
+                <div class="card-quote">
+                    <p>"Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 06 · Rosalind Franklin ── -->
+        <article class="tribute-card" data-index="6">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #0f2a2a 0%, #0a1f1f 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="rosalind_franklin_portrait.png" alt="Rosalind Franklin — with Photo 51 glowing behind her" loading="lazy">
+                <span class="initials">RF</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">06</span>
+                <div class="card-field"><span class="dot"></span> Molecular Biology &bull; X-Ray Crystallography</div>
+                <h2 class="card-name">Rosalind Franklin</h2>
+                <p class="card-years">1920 – 1958 &nbsp;·&nbsp; Gone at 37</p>
+                <p class="card-achievement">
+                    Her <strong>Photo 51</strong> — a single X-ray diffraction image — was the Rosetta Stone
+                    of DNA's double helix structure. Watson and Crick used her data without proper
+                    credit to build their model and win the Nobel. She never received one. Cancer
+                    took her at 37, likely from the very radiation she worked with.
+                    The helix of life was her photograph.
+                </p>
+                <div class="card-quote">
+                    <p>"Science and everyday life cannot and should not be separated."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 07 · Margaret Hamilton ── -->
+        <article class="tribute-card" data-index="7">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #1a1a2e 0%, #16162a 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="margaret_hamilton_portrait.png" alt="Margaret Hamilton — beside the Apollo 11 source code stack, Mission Control behind her" loading="lazy">
+                <span class="initials">MH</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">07</span>
+                <div class="card-field"><span class="dot"></span> Software Engineering &bull; NASA</div>
+                <h2 class="card-name">Margaret Hamilton</h2>
+                <p class="card-years">1936 – present &nbsp;·&nbsp; Pioneer</p>
+                <p class="card-achievement">
+                    Led the software team for <strong>Apollo 11's onboard flight computer</strong>. When alarms
+                    fired during lunar descent, her priority-based architecture shed non-essential
+                    tasks and kept the landing on track. She <strong>coined the term "software engineering"</strong>
+                    to give the discipline the respect it deserved.
+                    She wrote the code that landed humanity on the Moon.
+                </p>
+                <div class="card-quote">
+                    <p>"There was no choice but to be pioneers."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 08 · Dorothy Vaughan ── -->
+        <article class="tribute-card" data-index="8">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #2a1f0f 0%, #1f180a 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="dorothy_vaughan_portrait.png" alt="Dorothy Vaughan — with IBM panels and FORTRAN code behind her" loading="lazy">
+                <span class="initials">DV</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">08</span>
+                <div class="card-field"><span class="dot"></span> Computing &bull; Mathematics &bull; NASA</div>
+                <h2 class="card-name">Dorothy Vaughan</h2>
+                <p class="card-years">1910 – 2008 &nbsp;·&nbsp; NASA's First Black Supervisor</p>
+                <p class="card-achievement">
+                    When IBM machines threatened to replace human computers, she didn't wait
+                    to be made obsolete — she <strong>taught herself and her entire team FORTRAN</strong>,
+                    making them indispensable. NASA's first Black supervisor, she led with quiet
+                    brilliance and fierce determination. She didn't break the glass ceiling;
+                    she reprogrammed it.
+                </p>
+                <div class="card-quote">
+                    <p>"I changed what I could, and what I couldn't, I endured."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 09 · Emmy Noether ── -->
+        <article class="tribute-card" data-index="9">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #25103a 0%, #1a0a2a 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="emmy_noether_portrait.png" alt="Emmy Noether" loading="lazy">
+                <span class="initials">EN</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">09</span>
+                <div class="card-field"><span class="dot"></span> Mathematics &bull; Abstract Algebra</div>
+                <h2 class="card-name">Emmy Noether</h2>
+                <p class="card-years">1882 – 1935 &nbsp;·&nbsp; The Mother of Modern Algebra</p>
+                <p class="card-achievement">
+                    <strong>Noether's theorem</strong> — the bridge between symmetry and conservation laws — is
+                    foundational to all of modern physics. She revolutionized abstract algebra
+                    and ring theory. Universities refused to pay her because she was a woman,
+                    so she taught for free. Einstein himself called her <em>"the most significant
+                    creative mathematical genius thus far produced."</em>
+                </p>
+                <div class="card-quote">
+                    <p>"My methods are really methods of working and thinking; this is why they have crept in everywhere anonymously."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 10 · Chien-Shiung Wu ── -->
+        <article class="tribute-card" data-index="10">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #2a0f0f 0%, #1f0a0a 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="chien_shiung_wu_portrait.png" alt="Chien-Shiung Wu — beside the Cobalt-60 parity violation experiment" loading="lazy">
+                <span class="initials">CW</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">10</span>
+                <div class="card-field"><span class="dot"></span> Nuclear &bull; Particle Physics</div>
+                <h2 class="card-name">Chien-Shiung Wu</h2>
+                <p class="card-years">1912 – 1997 &nbsp;·&nbsp; The First Lady of Physics</p>
+                <p class="card-achievement">
+                    Experimentally <strong>disproved the conservation of parity</strong> — one of the most
+                    shocking results in physics history. Her male colleagues Lee and Yang received
+                    the Nobel for the theory; she was excluded despite conducting the experiment
+                    that proved it. Also worked on the Manhattan Project, improving
+                    uranium enrichment. The boss, always.
+                </p>
+                <div class="card-quote">
+                    <p>"It is shameful that there are so few women in science... In China there are many, many women in physics. There is a misconception in America that women scientists are all dowdy spinsters."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 11 · Maryam Mirzakhani ── -->
+        <article class="tribute-card" data-index="11">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #2a1528 0%, #1f0f1f 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="maryam_mirzakhani_portrait.png" alt="Maryam Mirzakhani — surrounded by Riemann surfaces and the Fields Medal" loading="lazy">
+                <span class="initials">MM</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">11</span>
+                <div class="card-field"><span class="dot"></span> Mathematics &bull; Geometry &bull; Dynamics</div>
+                <h2 class="card-name">Maryam Mirzakhani</h2>
+                <p class="card-years">1977 – 2017 &nbsp;·&nbsp; Gone at 40</p>
+                <p class="card-achievement">
+                    First woman — and first Iranian — to win the <strong>Fields Medal</strong> (2014),
+                    mathematics' highest honor. Her work on Riemann surfaces and moduli spaces
+                    was described as "dazzling." She worked by drawing on enormous sheets of
+                    paper spread across the floor; her daughter called it "painting."
+                    She painted infinity, and infinity was beautiful.
+                </p>
+                <div class="card-quote">
+                    <p>"The beauty of mathematics only shows itself to more patient followers."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 12 · Mae Jemison ── -->
+        <article class="tribute-card" data-index="12">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #2a1a0a 0%, #1f150a 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="mae_jemison_portrait.png" alt="Mae Jemison — in her NASA flight suit with Earth visible through the spacecraft window" loading="lazy">
+                <span class="initials">MJ</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">12</span>
+                <div class="card-field"><span class="dot"></span> Space &bull; Medicine &bull; Engineering</div>
+                <h2 class="card-name">Mae Jemison</h2>
+                <p class="card-years">1956 – present &nbsp;·&nbsp; First Black Woman in Space</p>
+                <p class="card-achievement">
+                    Physician. Engineer. Peace Corps doctor in West Africa. Then she flew aboard
+                    <strong>STS-47 in 1992</strong> — the first Black woman to travel to space. After NASA,
+                    she founded a technology company and a science literacy program. Also appeared
+                    on Star Trek: TNG because Nichelle Nichols inspired her as a child.
+                    Full circle. Full trajectory.
+                </p>
+                <div class="card-quote">
+                    <p>"Never limit yourself because of others' limited imagination; never limit others because of your own limited imagination."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 13 · Hypatia ── -->
+        <article class="tribute-card" data-index="13">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #2a2a1a 0%, #1f1f0f 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="hypatia_portrait.png" alt="Hypatia of Alexandria — holding an astrolabe in the Great Library, stars visible through the ceiling" loading="lazy">
+                <span class="initials">H</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">13</span>
+                <div class="card-field"><span class="dot"></span> Mathematics &bull; Astronomy &bull; Philosophy</div>
+                <h2 class="card-name">Hypatia of Alexandria</h2>
+                <p class="card-years">c. 350 – 415 AD &nbsp;·&nbsp; Murdered for Her Intellect</p>
+                <p class="card-achievement">
+                    The last great scholar of ancient Alexandria. Taught Neoplatonism, edited
+                    Ptolemy's <em>Almagest</em>, built astrolabes and hydrometers. In a world that was
+                    turning from reason to dogma, she held the light of knowledge. A Christian
+                    mob <strong>murdered her</strong> for her influence. Sixteen centuries later, her name
+                    still burns bright. Long live.
+                </p>
+                <div class="card-quote">
+                    <p>"Reserve your right to think, for even to think wrongly is better than not to think at all."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 14 · Lise Meitner ── -->
+        <article class="tribute-card" data-index="14">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #2a200a 0%, #1f180a 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="lise_meitner_portrait.png" alt="Lise Meitner — with Element 109 Meitnerium glowing on the periodic table behind her" loading="lazy">
+                <span class="initials">LM</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">14</span>
+                <div class="card-field"><span class="dot"></span> Nuclear Physics &bull; Element 109</div>
+                <h2 class="card-name">Lise Meitner</h2>
+                <p class="card-years">1878 – 1968 &nbsp;·&nbsp; The Mother of Nuclear Fission</p>
+                <p class="card-achievement">
+                    Provided the first theoretical explanation of <strong>nuclear fission</strong>. Her partner
+                    Otto Hahn received the Nobel; she was overlooked — partly because she'd
+                    fled Nazi Germany as a Jewish woman. Einstein called her "the German Marie Curie."
+                    <strong>Element 109 — Meitnerium (Mt)</strong> — sits on the periodic table forever.
+                    Beautiful, brilliant, and immortal in the elements themselves.
+                </p>
+                <div class="card-quote">
+                    <p>"Science makes people reach selflessly for truth and objectivity; it teaches people to accept reality, with wonder and admiration."</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ── 15 · Barbara McClintock ── -->
+        <article class="tribute-card" data-index="15">
+            <div class="card-visual">
+                <div class="gradient-bg" style="background: linear-gradient(135deg, #1a2a10 0%, #0f1f0a 50%, #0e0e18 100%);"></div>
+                <img class="portrait-img" src="barbara_mcclintock_portrait.png" alt="Barbara McClintock — with her multicolored maize and microscope" loading="lazy">
+                <span class="initials">BM</span>
+            </div>
+            <div class="card-content">
+                <span class="card-number">15</span>
+                <div class="card-field"><span class="dot"></span> Genetics &bull; Cytogenetics</div>
+                <h2 class="card-name">Barbara McClintock</h2>
+                <p class="card-years">1902 – 1992 &nbsp;·&nbsp; Solo Nobel at 81</p>
+                <p class="card-achievement">
+                    Discovered <strong>genetic transposition</strong> — "jumping genes" — in maize in the 1940s.
+                    The scientific establishment dismissed her for <em>decades</em>. Called her work crazy.
+                    Ignored her. She kept working. In 1983, at age 81, she received the
+                    <strong>Nobel Prize in Physiology or Medicine — alone</strong>. Nobody can turn you off
+                    when you know you're right.
+                </p>
+                <div class="card-quote">
+                    <p>"If you know you are on the right track, if you have this inner knowledge, then nobody can turn you off… no matter what they say."</p>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- ════════════════════════ MEMORIAL ════════════════════════ -->
+    <section class="container memorial">
+        <h2 class="memorial-title">Taken Too Soon</h2>
+        <p class="memorial-text">
+            Some of the brightest lights burn the shortest.
+            Cancer, violence, and a world not yet ready for them
+            stole these women before they could see the full measure
+            of what they'd given us.
+        </p>
+        <div class="taken-too-soon">
+            <div class="soul">
+                <div class="age-ring">36</div>
+                <div class="name">Ada Lovelace</div>
+                <div class="label">Uterine cancer</div>
+            </div>
+            <div class="soul">
+                <div class="age-ring">37</div>
+                <div class="name">Rosalind Franklin</div>
+                <div class="label">Ovarian cancer</div>
+            </div>
+            <div class="soul">
+                <div class="age-ring">40</div>
+                <div class="name">Maryam Mirzakhani</div>
+                <div class="label">Breast cancer</div>
+            </div>
+            <div class="soul">
+                <div class="age-ring">~65</div>
+                <div class="name">Hypatia</div>
+                <div class="label">Murdered by mob</div>
+            </div>
+            <div class="soul">
+                <div class="age-ring">53</div>
+                <div class="name">Emmy Noether</div>
+                <div class="label">Post-surgical complications</div>
+            </div>
+            <div class="soul">
+                <div class="age-ring">66</div>
+                <div class="name">Marie Curie</div>
+                <div class="label">Aplastic anemia from radiation</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════ DENIED ════════════════════════ -->
+    <section class="container denied">
+        <h2 class="denied-title">The Nobels They Never Received</h2>
+        <p class="denied-subtitle">History's most consequential oversights</p>
+        <div class="denied-grid">
+            <div class="denied-item">
+                <div class="who">Rosalind Franklin</div>
+                <div class="what">
+                    Photo 51 was the key evidence for the double helix.
+                    Watson &amp; Crick received the <em>1962 Nobel in Medicine</em>.
+                    Franklin died in 1958 — the Nobel is not awarded posthumously.
+                </div>
+            </div>
+            <div class="denied-item">
+                <div class="who">Chien-Shiung Wu</div>
+                <div class="what">
+                    Designed and executed the experiment proving parity violation.
+                    Lee &amp; Yang received the <em>1957 Nobel in Physics</em>.
+                    Wu was excluded — she merely did the experiment.
+                </div>
+            </div>
+            <div class="denied-item">
+                <div class="who">Lise Meitner</div>
+                <div class="what">
+                    First to explain nuclear fission theoretically.
+                    Her lab partner Otto Hahn received the <em>1944 Nobel in Chemistry</em>.
+                    She had fled Nazi Germany — out of sight, out of the committee's mind.
+                </div>
+            </div>
+            <div class="denied-item">
+                <div class="who">Emmy Noether</div>
+                <div class="what">
+                    Noether's theorem is foundational to <em>all of modern physics</em>.
+                    No Nobel, no major prize in her lifetime. She wasn't even paid
+                    by the university where she taught for years.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════ CLOSING ════════════════════════ -->
+    <section class="container closing">
+        <p class="closing-quote">
+            "Well-behaved women seldom make history."
+        </p>
+        <p class="closing-attribution">— Laurel Thatcher Ulrich</p>
+        <div class="closing-footer">
+            <p>Built with <span class="heart">&#9830;</span> by Sultan &mdash; May 2026</p>
+            <p style="margin-top: 0.5rem;">For Ada, Grace, Hedy, Katherine, Marie, Rosalind, Margaret,<br>
+            Dorothy, Emmy, Chien-Shiung, Maryam, Mae, Hypatia, Lise, and Barbara.<br>
+            The world would never have been the same without you.</p>
+        </div>
+    </section>
+
+    <!-- ════════════════════════ CARD NAVIGATOR ════════════════════════ -->
+    <nav class="card-nav" id="cardNav">
+        <button id="navUp" title="Previous (↑)" disabled>&#9650;</button>
+        <div class="nav-counter">
+            <span class="current" id="navCurrent">1</span>
+            <span class="total">of 15</span>
+        </div>
+        <div class="dot-trail" id="dotTrail"></div>
+        <button id="navDown" title="Next (↓)">&#9660;</button>
+        <div class="nav-name" id="navName">Ada Lovelace</div>
+        <button class="music-toggle" id="musicToggle" title="Toggle music">&#9835;</button>
+        <button class="music-toggle" id="autoplayToggle" title="Auto-slideshow (Space)">&#9654;</button>
+    </nav>
+
+    <!-- Autoplay progress ring -->
+    <div class="autoplay-ring" id="autoplayRing">
+        <svg viewBox="0 0 44 44">
+            <circle class="ring-bg" cx="22" cy="22" r="19"/>
+            <circle class="ring-fill" id="ringFill" cx="22" cy="22" r="19"/>
+        </svg>
+    </div>
+
+    <!-- ════════════════════════ SCRIPTS ════════════════════════ -->
+    <script>
+    (function() {
+        'use strict';
+
+        const NAMES = [
+            'Ada Lovelace','Grace Hopper','Hedy Lamarr','Katherine Johnson',
+            'Marie Curie','Rosalind Franklin','Margaret Hamilton','Dorothy Vaughan',
+            'Emmy Noether','Chien-Shiung Wu','Maryam Mirzakhani','Mae Jemison',
+            'Hypatia','Lise Meitner','Barbara McClintock'
+        ];
+
+        // ── Starfield ──
+        const sf = document.getElementById('starfield');
+        for (let i = 0; i < 200; i++) {
+            const s = document.createElement('div');
+            s.className = 'star';
+            const size = Math.random() * 2 + 0.5;
+            Object.assign(s.style, {
+                width: size + 'px', height: size + 'px',
+                left: Math.random() * 100 + '%', top: Math.random() * 100 + '%',
+                animationDelay: (Math.random() * 5) + 's'
+            });
+            s.style.setProperty('--dur', (Math.random() * 4 + 2) + 's');
+            s.style.setProperty('--min-o', (Math.random() * 0.2 + 0.05).toFixed(2));
+            s.style.setProperty('--max-o', (Math.random() * 0.5 + 0.3).toFixed(2));
+            sf.appendChild(s);
+        }
+
+        // ── Lazy portrait loading ──
+        document.querySelectorAll('.portrait-img').forEach(img => {
+            img.onload = function() { this.classList.add('loaded'); };
+            img.onerror = function() { this.style.display = 'none'; };
+        });
+
+        // ── Card Navigation ──
+        const cards = Array.from(document.querySelectorAll('.tribute-card'));
+        const hero = document.querySelector('.hero');
+        const memorial = document.querySelector('.memorial');
+        const denied = document.querySelector('.denied');
+        const closing = document.querySelector('.closing');
+        const endSections = [memorial, denied, closing];
+        const TOTAL_STOPS = 18; // 15 cards + memorial + denied + closing
+        const nav = document.getElementById('cardNav');
+        const navCurrent = document.getElementById('navCurrent');
+        const navName = document.getElementById('navName');
+        const navUp = document.getElementById('navUp');
+        const navDown = document.getElementById('navDown');
+        const dotTrail = document.getElementById('dotTrail');
+        let currentIndex = -1;
+        let isScrolling = false;
+        let scrollTimeout;
+
+        const END_NAMES = ['Taken Too Soon', 'Nobels Denied', 'Closing'];
+
+        // Build dot trail (15 cards + 3 end sections)
+        for (let i = 0; i < TOTAL_STOPS; i++) {
+            const pip = document.createElement('div');
+            pip.className = 'pip';
+            pip.title = i < 15 ? NAMES[i] : END_NAMES[i - 15];
+            pip.addEventListener('click', () => navigateTo(i));
+            pip.style.cursor = 'pointer';
+            dotTrail.appendChild(pip);
+        }
+        const pips = dotTrail.querySelectorAll('.pip');
+
+        function updateNav(idx) {
+            if (idx === currentIndex) return;
+            currentIndex = idx;
+            if (idx < 15) {
+                navCurrent.textContent = String(idx + 1).padStart(2, '0');
+                navName.textContent = NAMES[idx] || '';
+            } else {
+                navCurrent.innerHTML = '&#9830;';
+                navName.textContent = END_NAMES[idx - 15] || '';
+            }
+            navUp.disabled = idx <= 0;
+            navDown.disabled = idx >= TOTAL_STOPS - 1;
+            pips.forEach((p, i) => p.classList.toggle('lit', i === idx));
+        }
+
+        function getStopElement(idx) {
+            if (idx < 15) return cards[idx];
+            return endSections[idx - 15] || null;
+        }
+
+        function navigateTo(idx) {
+            if (idx < 0 || idx >= TOTAL_STOPS || isScrolling) return;
+            isScrolling = true;
+            const el = getStopElement(idx);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            updateNav(idx);
+            if (idx < 15) playMelodyForCard(idx);
+            clearTimeout(scrollTimeout);
+            scrollTimeout = setTimeout(() => { isScrolling = false; }, 900);
+        }
+
+        // Show/hide nav based on scroll past hero
+        const heroObserver = new IntersectionObserver(([e]) => {
+            nav.classList.toggle('active', !e.isIntersecting);
+        }, { threshold: 0.3 });
+        heroObserver.observe(hero);
+
+        // Track active card + end sections
+        const cardObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    const cardIdx = cards.indexOf(entry.target);
+                    if (cardIdx !== -1) {
+                        updateNav(cardIdx);
+                        playMelodyForCard(cardIdx);
+                    } else {
+                        const endIdx = endSections.indexOf(entry.target);
+                        if (endIdx !== -1) updateNav(15 + endIdx);
+                    }
+                }
+            });
+        }, { threshold: 0.35, rootMargin: '-10% 0px -10% 0px' });
+        cards.forEach(c => cardObserver.observe(c));
+        endSections.forEach(s => cardObserver.observe(s));
+
+        // Nav button clicks
+        navUp.addEventListener('click', () => navigateTo(currentIndex - 1));
+        navDown.addEventListener('click', () => navigateTo(currentIndex + 1));
+
+        // Hero chevron → first card
+        document.querySelector('.scroll-indicator').addEventListener('click', () => navigateTo(0));
+        document.querySelector('.scroll-indicator').style.cursor = 'pointer';
+
+        // Keyboard navigation (arrows pause autoplay — user takes over)
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+                e.preventDefault();
+                if (window._stopAutoplay) window._stopAutoplay();
+                if (!nav.classList.contains('active')) {
+                    navigateTo(0);
+                } else if (currentIndex < TOTAL_STOPS - 1) {
+                    navigateTo(currentIndex + 1);
+                }
+            } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+                e.preventDefault();
+                if (window._stopAutoplay) window._stopAutoplay();
+                if (currentIndex <= 0) {
+                    hero.scrollIntoView({ behavior: 'smooth' });
+                } else {
+                    navigateTo(currentIndex - 1);
+                }
+            }
+        });
+
+        // ══════════════════════════════════════════════════════════
+        // ── Cinematic WebAudio Engine ──
+        // ══════════════════════════════════════════════════════════
+        let audioCtx = null;
+        let reverbNode = null;
+        let masterGain = null;
+        let musicMuted = false;
+        let lastPlayedIndex = -1;
+        const musicBtn = document.getElementById('musicToggle');
+
+        function ensureAudio() {
+            if (audioCtx) { if (audioCtx.state === 'suspended') audioCtx.resume(); return; }
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            masterGain = audioCtx.createGain();
+            masterGain.gain.value = 0.7;
+            const comp = audioCtx.createDynamicsCompressor();
+            comp.threshold.value = -20; comp.ratio.value = 4;
+            reverbNode = audioCtx.createConvolver();
+            reverbNode.buffer = buildReverbIR(audioCtx, 3.0, 2.5);
+            const dryGain = audioCtx.createGain(); dryGain.gain.value = 0.5;
+            const wetGain = audioCtx.createGain(); wetGain.gain.value = 0.5;
+            masterGain.connect(dryGain).connect(comp);
+            masterGain.connect(reverbNode).connect(wetGain).connect(comp);
+            comp.connect(audioCtx.destination);
+        }
+
+        function buildReverbIR(ctx, duration, decay) {
+            const len = ctx.sampleRate * duration;
+            const buf = ctx.createBuffer(2, len, ctx.sampleRate);
+            for (let ch = 0; ch < 2; ch++) {
+                const d = buf.getChannelData(ch);
+                for (let i = 0; i < len; i++) {
+                    d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, decay);
+                }
+            }
+            return buf;
+        }
+
+        musicBtn.addEventListener('click', () => {
+            musicMuted = !musicMuted;
+            musicBtn.classList.toggle('muted', musicMuted);
+            musicBtn.title = musicMuted ? 'Music off' : 'Music on';
+        });
+
+        document.addEventListener('click', () => ensureAudio(), { once: true });
+        document.addEventListener('keydown', () => ensureAudio(), { once: true });
+
+        // ── Synth building blocks ──
+
+        function pad(freqs, start, dur, vol, filterFreq) {
+            const ctx = audioCtx;
+            const filter = ctx.createBiquadFilter();
+            filter.type = 'lowpass';
+            filter.frequency.setValueAtTime(filterFreq || 1200, start);
+            filter.Q.value = 0.5;
+            const env = ctx.createGain();
+            const v = vol || 0.04;
+            const atk = Math.min(dur * 0.3, 0.8);
+            const rel = Math.min(dur * 0.3, 1.0);
+            env.gain.setValueAtTime(0, start);
+            env.gain.linearRampToValueAtTime(v, start + atk);
+            env.gain.setValueAtTime(v, start + dur - rel);
+            env.gain.linearRampToValueAtTime(0, start + dur);
+            filter.connect(env).connect(masterGain);
+            freqs.forEach(f => {
+                [-8, -3, 3, 8, 12, -12].forEach(d => {
+                    const o = ctx.createOscillator();
+                    o.type = 'sine';
+                    o.frequency.value = f;
+                    o.detune.value = d;
+                    o.connect(filter);
+                    o.start(start); o.stop(start + dur + 0.2);
+                });
+            });
+        }
+
+        function warmPad(freqs, start, dur, vol) {
+            const ctx = audioCtx;
+            const filter = ctx.createBiquadFilter();
+            filter.type = 'lowpass';
+            filter.frequency.setValueAtTime(800, start);
+            filter.frequency.linearRampToValueAtTime(1400, start + dur * 0.5);
+            filter.frequency.linearRampToValueAtTime(600, start + dur);
+            filter.Q.value = 1.0;
+            const env = ctx.createGain();
+            const v = vol || 0.035;
+            env.gain.setValueAtTime(0, start);
+            env.gain.linearRampToValueAtTime(v, start + 0.6);
+            env.gain.setValueAtTime(v, start + dur - 0.8);
+            env.gain.linearRampToValueAtTime(0, start + dur);
+            filter.connect(env).connect(masterGain);
+            freqs.forEach(f => {
+                ['sine','triangle'].forEach(type => {
+                    [-6, 0, 6].forEach(d => {
+                        const o = ctx.createOscillator();
+                        o.type = type;
+                        o.frequency.value = f;
+                        o.detune.value = d + (Math.random() * 4 - 2);
+                        o.connect(filter);
+                        o.start(start); o.stop(start + dur + 0.3);
+                    });
+                });
+            });
+        }
+
+        function bell(freq, start, dur, vol) {
+            const ctx = audioCtx;
+            const partials = [1, 2.0, 3.0, 4.2, 5.4];
+            const amps = [1, 0.5, 0.25, 0.12, 0.06];
+            partials.forEach((p, i) => {
+                const o = ctx.createOscillator();
+                const g = ctx.createGain();
+                o.type = 'sine';
+                o.frequency.value = freq * p;
+                const a = (vol || 0.04) * amps[i];
+                g.gain.setValueAtTime(a, start);
+                g.gain.exponentialRampToValueAtTime(0.0001, start + dur * (1 - i * 0.12));
+                o.connect(g).connect(masterGain);
+                o.start(start); o.stop(start + dur + 0.1);
+            });
+        }
+
+        function pluck(freq, start, dur, vol) {
+            const ctx = audioCtx;
+            const o = ctx.createOscillator();
+            const o2 = ctx.createOscillator();
+            const filter = ctx.createBiquadFilter();
+            filter.type = 'lowpass';
+            filter.frequency.setValueAtTime(freq * 6, start);
+            filter.frequency.exponentialRampToValueAtTime(freq * 1.5, start + dur * 0.6);
+            filter.Q.value = 1;
+            const g = ctx.createGain();
+            const v = vol || 0.06;
+            g.gain.setValueAtTime(v, start);
+            g.gain.exponentialRampToValueAtTime(0.0001, start + dur);
+            o.type = 'triangle'; o.frequency.value = freq;
+            o2.type = 'sine'; o2.frequency.value = freq * 1.002;
+            o.connect(filter); o2.connect(filter);
+            filter.connect(g).connect(masterGain);
+            o.start(start); o.stop(start + dur + 0.1);
+            o2.start(start); o2.stop(start + dur + 0.1);
+        }
+
+        function deepBass(freq, start, dur, vol) {
+            const ctx = audioCtx;
+            const o = ctx.createOscillator();
+            const g = ctx.createGain();
+            const v = vol || 0.05;
+            o.type = 'sine'; o.frequency.value = freq;
+            g.gain.setValueAtTime(0, start);
+            g.gain.linearRampToValueAtTime(v, start + 0.4);
+            g.gain.setValueAtTime(v, start + dur - 0.5);
+            g.gain.linearRampToValueAtTime(0, start + dur);
+            o.connect(g).connect(masterGain);
+            o.start(start); o.stop(start + dur + 0.2);
+        }
+
+        function shimmer(freq, start, dur, vol) {
+            const ctx = audioCtx;
+            const v = vol || 0.015;
+            [0, 0.003, -0.003, 0.007].forEach(detRatio => {
+                const o = ctx.createOscillator();
+                const g = ctx.createGain();
+                o.type = 'sine';
+                o.frequency.value = freq * (1 + detRatio);
+                g.gain.setValueAtTime(0, start);
+                g.gain.linearRampToValueAtTime(v, start + dur * 0.4);
+                g.gain.linearRampToValueAtTime(0, start + dur);
+                o.connect(g).connect(masterGain);
+                o.start(start); o.stop(start + dur + 0.1);
+            });
+        }
+
+        // ── 15 Cinematic Compositions ──
+
+        const melodies = [
+            // 01 Ada — Gentle melancholic waltz (Am → F → C → G)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(110, t, 6, 0.04);
+                warmPad([220, 261.63, 329.63], t, 2.0, 0.03);
+                warmPad([174.61, 220, 261.63, 349.23], t + 1.5, 2.0, 0.03);
+                warmPad([261.63, 329.63, 392], t + 3.0, 2.0, 0.03);
+                warmPad([196, 246.94, 293.66, 392], t + 4.5, 2.0, 0.03);
+                [659.25, 783.99, 880, 783.99, 659.25, 523.25, 587.33, 659.25].forEach((f, i) => {
+                    bell(f, t + 0.2 + i * 0.45, 1.8, 0.03);
+                });
+                shimmer(1318.5, t + 0.5, 5.5, 0.01);
+            },
+
+            // 02 Grace — Noble, stately strength (D → A → Bm → G)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(73.42, t, 6, 0.05);
+                deepBass(110, t, 6, 0.03);
+                pad([146.83, 220, 293.66, 369.99], t, 2.2, 0.035, 900);
+                pad([110, 164.81, 220, 277.18], t + 1.8, 2.2, 0.035, 900);
+                pad([123.47, 185.00, 246.94, 293.66], t + 3.5, 2.5, 0.035, 1000);
+                [587.33, 554.37, 493.88, 440, 493.88, 554.37, 587.33, 739.99].forEach((f, i) => {
+                    pluck(f, t + 0.3 + i * 0.42, 1.2, 0.05);
+                });
+            },
+
+            // 03 Hedy — Lush Hollywood romance (Bbmaj7 → Gm → Ebmaj7 → F)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(116.54, t, 7, 0.04);
+                warmPad([233.08, 293.66, 349.23, 440], t, 2.2, 0.035);
+                warmPad([196, 233.08, 293.66, 349.23], t + 1.8, 2.2, 0.035);
+                warmPad([155.56, 196, 233.08, 293.66], t + 3.5, 2.2, 0.035);
+                warmPad([174.61, 220, 261.63, 349.23], t + 5.0, 2.0, 0.03);
+                [466.16, 523.25, 587.33, 523.25, 466.16, 440, 466.16, 587.33, 698.46].forEach((f, i) => {
+                    bell(f, t + 0.4 + i * 0.5, 2.0, 0.025);
+                });
+                shimmer(1174.66, t + 1, 5.5, 0.012);
+            },
+
+            // 04 Katherine — Celestial, vast (E → B → C#m → A)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(82.41, t, 7, 0.04);
+                pad([164.81, 207.65, 246.94, 329.63], t, 2.5, 0.03, 1500);
+                pad([123.47, 185.00, 246.94, 311.13], t + 2.0, 2.5, 0.03, 1500);
+                pad([138.59, 207.65, 277.18, 329.63], t + 4.0, 2.5, 0.03, 1500);
+                pad([110, 164.81, 220, 277.18], t + 5.5, 2.0, 0.025, 1200);
+                [659.25, 739.99, 830.61, 987.77, 830.61, 739.99, 659.25, 493.88, 659.25].forEach((f, i) => {
+                    shimmer(f, t + 0.2 + i * 0.5, 2.0, 0.02);
+                });
+                bell(1318.5, t + 2.0, 3.0, 0.015);
+                bell(1567.98, t + 3.5, 3.0, 0.012);
+            },
+
+            // 05 Marie — Glowing, otherworldly (C → Am → F → G, whole-tone shimmer)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(65.41, t, 7, 0.04);
+                warmPad([261.63, 329.63, 392], t, 2.2, 0.03);
+                warmPad([220, 261.63, 329.63], t + 1.8, 2.2, 0.03);
+                warmPad([174.61, 220, 261.63, 349.23], t + 3.5, 2.2, 0.03);
+                warmPad([196, 246.94, 293.66, 392], t + 5.0, 2.0, 0.025);
+                [523.25, 587.33, 659.25, 739.99, 830.61, 739.99, 659.25, 587.33].forEach((f, i) => {
+                    bell(f, t + 0.3 + i * 0.45, 2.2, 0.025);
+                });
+                shimmer(1046.50, t + 0.5, 6, 0.015);
+                shimmer(1174.66, t + 1.5, 5, 0.01);
+            },
+
+            // 06 Rosalind — Crystalline, bittersweet (Am → Em → F → Dm)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(110, t, 7, 0.035);
+                pad([220, 261.63, 329.63], t, 2.0, 0.03, 1800);
+                pad([164.81, 246.94, 329.63, 392], t + 1.7, 2.0, 0.03, 1800);
+                pad([174.61, 220, 261.63, 349.23], t + 3.3, 2.0, 0.03, 1600);
+                pad([146.83, 220, 293.66, 349.23], t + 5.0, 2.0, 0.025, 1400);
+                [880, 1046.50, 987.77, 880, 783.99, 659.25, 783.99, 880].forEach((f, i) => {
+                    bell(f, t + 0.15 + i * 0.42, 1.6, 0.025);
+                });
+                shimmer(1760, t + 0.5, 5, 0.008);
+            },
+
+            // 07 Margaret — Mission control → triumphant crescendo (D → G → A → D)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                bell(1200, t, 0.3, 0.02);
+                bell(1400, t + 0.25, 0.3, 0.02);
+                bell(1200, t + 0.5, 0.3, 0.02);
+                deepBass(73.42, t + 1.0, 5.5, 0.05);
+                deepBass(146.83, t + 1.0, 5.5, 0.03);
+                pad([146.83, 220, 293.66, 369.99], t + 1.0, 2.0, 0.025, 800);
+                pad([196, 246.94, 293.66, 392], t + 2.5, 2.0, 0.03, 1000);
+                pad([220, 277.18, 329.63, 440], t + 4.0, 2.0, 0.035, 1200);
+                pad([293.66, 369.99, 440, 587.33], t + 5.0, 2.0, 0.04, 1400);
+                [440, 493.88, 587.33, 659.25, 587.33, 739.99, 880, 1174.66].forEach((f, i) => {
+                    bell(f, t + 1.2 + i * 0.42, 1.8, 0.02 + i * 0.003);
+                });
+            },
+
+            // 08 Dorothy — Warm, soulful jazz (Fmaj7 → Dm7 → G7 → Cmaj7)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(87.31, t, 7, 0.04);
+                warmPad([174.61, 220, 261.63, 329.63], t, 2.0, 0.035);
+                warmPad([146.83, 174.61, 220, 261.63], t + 1.7, 2.0, 0.035);
+                warmPad([196, 246.94, 293.66, 349.23], t + 3.3, 2.0, 0.035);
+                warmPad([261.63, 329.63, 392, 493.88], t + 5.0, 2.0, 0.03);
+                [349.23, 440, 392, 349.23, 329.63, 293.66, 329.63, 392, 440].forEach((f, i) => {
+                    pluck(f, t + 0.3 + i * 0.45, 1.4, 0.045);
+                });
+            },
+
+            // 09 Emmy — Mathematical beauty: perfect intervals building
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(65.41, t, 7, 0.04);
+                pad([130.81, 196], t, 1.8, 0.03, 1000);
+                pad([130.81, 196, 261.63], t + 1.4, 1.8, 0.03, 1100);
+                pad([130.81, 196, 261.63, 392], t + 2.8, 1.8, 0.03, 1200);
+                pad([130.81, 196, 261.63, 392, 523.25], t + 4.2, 2.5, 0.035, 1400);
+                [523.25, 659.25, 783.99, 1046.50, 783.99, 659.25, 523.25, 392, 523.25].forEach((f, i) => {
+                    bell(f, t + 0.3 + i * 0.45, 2.0, 0.022);
+                });
+                shimmer(1567.98, t + 2, 4.5, 0.01);
+            },
+
+            // 10 Chien-Shiung — Elegant Chinese pentatonic (C-D-E-G-A pads)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(130.81, t, 7, 0.035);
+                pad([261.63, 329.63, 392], t, 2.0, 0.03, 1300);
+                pad([293.66, 392, 440], t + 1.6, 2.0, 0.03, 1300);
+                pad([329.63, 392, 523.25], t + 3.2, 2.0, 0.03, 1300);
+                pad([261.63, 392, 523.25], t + 4.8, 2.2, 0.03, 1200);
+                [523.25, 587.33, 659.25, 783.99, 880, 783.99, 659.25, 587.33, 523.25].forEach((f, i) => {
+                    pluck(f, t + 0.2 + i * 0.4, 1.3, 0.04);
+                });
+                shimmer(1046.50, t + 1, 5, 0.01);
+            },
+
+            // 11 Maryam — Haunting Persian/Iranian modal (D double harmonic)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(73.42, t, 7, 0.04);
+                warmPad([146.83, 220, 293.66], t, 2.5, 0.03);
+                warmPad([155.56, 233.08, 311.13], t + 2.0, 2.5, 0.03);
+                warmPad([185.00, 220, 293.66], t + 4.0, 2.5, 0.03);
+                warmPad([146.83, 220, 277.18, 369.99], t + 5.5, 2.0, 0.025);
+                [293.66, 311.13, 369.99, 440, 466.16, 440, 369.99, 311.13, 293.66].forEach((f, i) => {
+                    bell(f, t + 0.3 + i * 0.48, 2.0, 0.03);
+                });
+                shimmer(587.33, t + 1, 5, 0.012);
+                shimmer(880, t + 2, 4, 0.008);
+            },
+
+            // 12 Mae — Epic ascending launch (C → G → Am → F → C, rising)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(65.41, t, 7, 0.05);
+                deepBass(98.00, t + 2, 5, 0.03);
+                pad([130.81, 164.81, 196], t, 1.5, 0.02, 600);
+                pad([196, 246.94, 293.66], t + 1.2, 1.5, 0.025, 800);
+                pad([220, 261.63, 329.63], t + 2.4, 1.5, 0.03, 1000);
+                pad([261.63, 349.23, 440], t + 3.5, 1.5, 0.035, 1200);
+                pad([329.63, 392, 523.25, 659.25], t + 4.5, 2.5, 0.04, 1600);
+                [261.63, 329.63, 392, 523.25, 659.25, 783.99, 1046.50, 1318.5].forEach((f, i) => {
+                    shimmer(f, t + 0.2 + i * 0.4, 2.5, 0.012 + i * 0.002);
+                });
+                bell(1567.98, t + 4.5, 2.5, 0.02);
+                bell(2093, t + 5.0, 2.0, 0.015);
+            },
+
+            // 13 Hypatia — Ancient temple meditation (open 5ths, Lydian)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(82.41, t, 7, 0.035);
+                pad([164.81, 246.94], t, 2.5, 0.03, 900);
+                pad([185.00, 277.18], t + 2.0, 2.5, 0.03, 900);
+                pad([164.81, 246.94, 329.63], t + 4.0, 3.0, 0.03, 900);
+                [329.63, 369.99, 440, 493.88, 440, 369.99, 329.63, 246.94, 329.63].forEach((f, i) => {
+                    pluck(f, t + 0.3 + i * 0.5, 1.6, 0.04);
+                });
+                shimmer(659.25, t + 1, 5, 0.01);
+            },
+
+            // 14 Lise — Powerful and bittersweet (Cm → Ab → Eb → Bb, crescendo)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(65.41, t, 7, 0.05);
+                warmPad([130.81, 155.56, 196], t, 2.0, 0.025);
+                warmPad([207.65, 261.63, 311.13], t + 1.5, 2.0, 0.03);
+                warmPad([155.56, 196, 233.08, 311.13], t + 3.0, 2.0, 0.035);
+                warmPad([116.54, 174.61, 233.08, 293.66], t + 4.5, 2.5, 0.04);
+                [311.13, 349.23, 415.30, 466.16, 523.25, 622.25, 739.99, 932.33].forEach((f, i) => {
+                    bell(f, t + 0.3 + i * 0.42, 2.0, 0.02 + i * 0.003);
+                });
+                shimmer(1244.51, t + 2, 4.5, 0.012);
+                shimmer(1567.98, t + 3, 3.5, 0.008);
+            },
+
+            // 15 Barbara — Pastoral, gentle, earthy (G → Em → C → D)
+            function() {
+                const t = audioCtx.currentTime + 0.05;
+                deepBass(98.00, t, 7, 0.035);
+                warmPad([196, 246.94, 293.66, 392], t, 2.2, 0.03);
+                warmPad([164.81, 196, 246.94, 329.63], t + 1.8, 2.2, 0.03);
+                warmPad([130.81, 196, 261.63, 329.63], t + 3.5, 2.2, 0.03);
+                warmPad([146.83, 220, 293.66, 369.99], t + 5.0, 2.0, 0.025);
+                [392, 440, 493.88, 523.25, 493.88, 440, 392, 329.63, 392].forEach((f, i) => {
+                    pluck(f, t + 0.2 + i * 0.44, 1.4, 0.04);
+                });
+                shimmer(783.99, t + 1, 5, 0.01);
+            }
+        ];
+
+        function playMelodyForCard(idx) {
+            if (musicMuted || !audioCtx || idx === lastPlayedIndex) return;
+            lastPlayedIndex = idx;
+            if (idx >= 0 && idx < melodies.length) {
+                try { melodies[idx](); } catch(e) {}
+            }
+        }
+
+        // Reset melody lock on scroll so re-visiting a card replays it
+        let resetTimeout;
+        window.addEventListener('scroll', () => {
+            clearTimeout(resetTimeout);
+            resetTimeout = setTimeout(() => { lastPlayedIndex = -1; }, 2000);
+        }, { passive: true });
+
+        // ══════════════════════════════════════════════════════════
+        // ── Auto-Slideshow — Music-Synced Graceful Traverse ──
+        // ══════════════════════════════════════════════════════════
+        const DWELL_MS = 7500;
+        const autoBtn = document.getElementById('autoplayToggle');
+        const autoRing = document.getElementById('autoplayRing');
+        const ringFill = document.getElementById('ringFill');
+        const CIRCUMFERENCE = 2 * Math.PI * 19;
+        let autoPlaying = false;
+        let autoTimer = null;
+        let progressRAF = null;
+        let dwellStart = 0;
+
+        function setRingProgress(pct) {
+            ringFill.style.strokeDashoffset = CIRCUMFERENCE * (1 - pct);
+        }
+
+        function animateRing() {
+            if (!autoPlaying) return;
+            const elapsed = Date.now() - dwellStart;
+            const pct = Math.min(elapsed / DWELL_MS, 1);
+            setRingProgress(pct);
+            if (pct < 1) {
+                progressRAF = requestAnimationFrame(animateRing);
+            }
+        }
+
+        function autoAdvance() {
+            if (!autoPlaying) return;
+            const next = currentIndex + 1;
+            if (next >= TOTAL_STOPS) {
+                stopAutoplay();
+                return;
+            }
+            lastPlayedIndex = -1;
+            navigateTo(next);
+            scheduleNext();
+        }
+
+        function scheduleNext() {
+            clearTimeout(autoTimer);
+            cancelAnimationFrame(progressRAF);
+            dwellStart = Date.now();
+            setRingProgress(0);
+            animateRing();
+            autoTimer = setTimeout(autoAdvance, DWELL_MS);
+        }
+
+        function startAutoplay() {
+            ensureAudio();
+            autoPlaying = true;
+            autoBtn.classList.add('playing');
+            autoBtn.innerHTML = '&#10074;&#10074;';
+            autoBtn.title = 'Pause slideshow (Space)';
+            autoRing.classList.add('active');
+
+            if (currentIndex < 0) {
+                lastPlayedIndex = -1;
+                navigateTo(0);
+            }
+            scheduleNext();
+        }
+
+        function stopAutoplay() {
+            autoPlaying = false;
+            clearTimeout(autoTimer);
+            cancelAnimationFrame(progressRAF);
+            autoBtn.classList.remove('playing');
+            autoBtn.innerHTML = '&#9654;';
+            autoBtn.title = 'Auto-slideshow (Space)';
+            autoRing.classList.remove('active');
+            setRingProgress(0);
+        }
+        window._stopAutoplay = () => { if (autoPlaying) stopAutoplay(); };
+
+        function toggleAutoplay() {
+            if (autoPlaying) stopAutoplay(); else startAutoplay();
+        }
+
+        autoBtn.addEventListener('click', toggleAutoplay);
+
+        // Space bar toggles autoplay; stop on manual nav
+        document.addEventListener('keydown', (e) => {
+            if (e.key === ' ' || e.code === 'Space') {
+                e.preventDefault();
+                toggleAutoplay();
+            }
+        });
+
+        // Manual arrow nav pauses autoplay so it doesn't fight the user
+        const origNavUp = navUp.onclick;
+        const origNavDown = navDown.onclick;
+        navUp.addEventListener('click', () => { if (autoPlaying) { stopAutoplay(); } });
+        navDown.addEventListener('click', () => { if (autoPlaying) { stopAutoplay(); } });
+
+        // Dot clicks also pause
+        pips.forEach(p => p.addEventListener('click', () => { if (autoPlaying) stopAutoplay(); }));
+
+    })();
+    </script>
+
+</body>
+</html>
